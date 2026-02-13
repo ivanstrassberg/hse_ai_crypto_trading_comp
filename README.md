@@ -1,0 +1,1 @@
+# hse_ai_crypto_trading_comp
