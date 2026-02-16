@@ -26,6 +26,28 @@ We aim to capture short‑term bounces in an uptrend while strictly limiting los
    - Momentum fade: RSI rises above 52  
    - Trend reversal: 7‑day MA drops below 20‑day MA  
 
+### Performance Analysis
+
+- Sharpe Ratio: 3.67
+
+- Total Return: 0.94%
+
+- Max Drawdown: -0.0%
+
+### Strengths:
+
+- Tight stop‑loss (1.6%) and take‑profit (3.2%) keep risk‑reward balanced.
+
+- Multiple exit signals (stop, profit, RSI, trend) prevent large drawdowns.
+
+- Volatility filter avoids trading during extremely quiet or turbulent periods.
+
+### Limitations & Learnings:
+
+- The strategy may miss strong trends because of the early profit‑taking.
+
+- It relies on the presence of a mild uptrend, which can be absent in prolonged bear markets.
+
 ### Decision Flowchart (Mermaid)
 ```mermaid
 graph TD
@@ -51,27 +73,7 @@ graph TD
     CheckRSIexit -->|Yes| Sell
     CheckTrendExit -->|Yes| Sell
 
-### Performance Analysis
-
-- Sharpe Ratio: 3.67
-
-- Total Return: 0.94%
-
-- Max Drawdown: -0.0%
-
-### Strengths:
-
-- Tight stop‑loss (1.6%) and take‑profit (3.2%) keep risk‑reward balanced.
-
-- Multiple exit signals (stop, profit, RSI, trend) prevent large drawdowns.
-
-- Volatility filter avoids trading during extremely quiet or turbulent periods.
-
-### Limitations & Learnings:
-
-- The strategy may miss strong trends because of the early profit‑taking.
-
-- It relies on the presence of a mild uptrend, which can be absent in prolonged bear markets.
+```
 
 
     
